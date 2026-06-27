@@ -1,3 +1,5 @@
+
 #Journal d'equipe
-## Statut: a demarrer
+
+## Statut: Alice avance sur le deploiement du serveur
 

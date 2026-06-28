@@ -1,3 +1,4 @@
 #Journal d'equipe
-## Statut: a demarrer
+## Statut: Bob avance sur la sécurité réseau
+
 

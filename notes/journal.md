@@ -1,5 +1,4 @@
 
-#Journal d'equipe
+Journal d'équipe
 
-## Statut: Alice avance sur le deploiement du serveur
-
+## statut: Alice avance sur le déploiement du serveur, Bob avance sur la sécurité réseau
